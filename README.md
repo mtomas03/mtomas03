@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning Information Systems; Distributed Systems; Programming and Development Paradigms
+🌱 I’m currently learning Information Systems; Distributed Systems; Programming and Development Paradigms; Computer Vision; Human-Computer Interaction; Big Data; Data Mining.
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=mtomas03&theme=radical&no-frame=false&no-bg=true&margin-w=4)
