@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning Information Systems; Distributed Systems; Programming and Development Paradigms; Computer Vision; Human-Computer Interaction; Big Data; Data Mining.
+🌱 I’m currently learning Information Systems; Distributed Systems; Computer Vision; Human-Computer Interaction; Big Data; Data Mining.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mtomas03) 
